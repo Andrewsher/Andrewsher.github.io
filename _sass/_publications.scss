@@ -1,0 +1,70 @@
+.page__content {
+  .publication-legend {
+    margin: 0 0 17px;
+    color: #595959;
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+
+  .publication-list {
+    margin: 0 0 1.5em;
+
+    .publication {
+      padding: 16px 0 17px;
+
+      &:first-child {
+        padding-top: 0;
+      }
+
+      & + .publication {
+        border-top: 1px solid $border-color;
+      }
+    }
+
+    .publication__title {
+      margin: 0 0 4px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.45;
+
+      a {
+        color: $text-color;
+        text-decoration: none;
+
+        &:hover,
+        &:focus {
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .publication__authors,
+    .publication__venue {
+      margin: 0 0 3px;
+      color: #595959;
+      font-size: 14px;
+      line-height: 1.6;
+      text-indent: 0;
+      overflow-wrap: anywhere;
+
+      strong {
+        color: $text-color;
+      }
+    }
+
+    .publication__venue {
+      margin-bottom: 0;
+
+      a {
+        margin-left: 4px;
+        text-decoration: none;
+        white-space: nowrap;
+
+        &:hover,
+        &:focus {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

@@ -29,12 +29,12 @@ When you are initially working your website, it is very useful to be able to pre
     ```
     On MacOS the commands are:
     ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
+    brew install ruby@3.3
+    export PATH="$(brew --prefix ruby@3.3)/bin:$PATH"
     ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+1. Use Ruby 3.3 for this repository. Ruby 4 is incompatible with the GitHub Pages dependency stack. On macOS, add the PATH setting above to your shell configuration to keep using Ruby 3.3 in new terminals. Node.js is only needed when rebuilding JavaScript assets.
+1. Run `bundle install` to install Ruby dependencies.
+1. Run `bundle exec jekyll serve --livereload --host localhost` to generate the HTML and serve it from `localhost:4000`. The local server automatically rebuilds and refreshes pages when content changes; restart it after changing `_config.yml`.
 
 If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
 
