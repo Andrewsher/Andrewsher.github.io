@@ -13,3 +13,5 @@ package-lock.json
 
 # DS_score
 *.DS_Store
+
+.sass-cache/
